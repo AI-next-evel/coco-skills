@@ -31,6 +31,22 @@ python3 video-beat-music/scripts/beat_analyze.py <video.mp4>
 
 See [`video-beat-music/SKILL.md`](video-beat-music/SKILL.md) for the full procedure.
 
+## 예시 / Examples
+
+실제 사용 흐름은 [`video-beat-music/examples/usage.md`](video-beat-music/examples/usage.md)를 참고하세요.
+
+See [`video-beat-music/examples/usage.md`](video-beat-music/examples/usage.md) for an end-to-end example.
+
+## 기여 / Contributing
+
+기여 방법은 [`CONTRIBUTING.md`](CONTRIBUTING.md)를 참고하세요. 버그 신고와 기능 제안은 [이슈](https://github.com/AI-next-evel/coco-skills/issues)로 남겨주세요.
+
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to contribute. Bug reports and feature requests are welcome via [Issues](https://github.com/AI-next-evel/coco-skills/issues).
+
+## 변경 이력 / Changelog
+
+[`CHANGELOG.md`](CHANGELOG.md)를 참고하세요. See [`CHANGELOG.md`](CHANGELOG.md).
+
 ## 라이선스 / License
 
-MIT
+MIT — 자세한 내용은 [`LICENSE`](LICENSE)를 참고하세요. See [`LICENSE`](LICENSE).
